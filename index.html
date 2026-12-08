@@ -122,15 +122,15 @@ svg.fade{position:absolute;left:-3%;bottom:0;width:106%;height:46vh;pointer-even
 <button class="snd" id="snd" hidden>♪ sound on</button><div class="snote" id="snote" hidden>turn your volume up for the tune</div>
 <div id="loader">
   <div class="bars" id="bars"></div>
-  <div id="ltext">from the second envelope</div>
-  <button id="open">OPEN</button>
+  <div id="ltext">a part of internet</div>
+  <button id="open">Unseal it</button>
 </div>
 
 <section class="hero">
   <div class="veil"></div>
   <h1>Gitali</h1>
-  <div class="hb">Happy birthday, di.</div>
-  <div class="made">I made this for you.</div>
+  <div class="hb">Happy birthday!</div>
+  <div class="made">Your 24th Chapter is live now!</div>
 
   <div id="sunwrap"><button id="sun" aria-label="Tap the sun"></button><div class="tapme" id="tapme">tap the sun ↓</div></div>
   <div class="clouds" id="clouds">
@@ -204,8 +204,8 @@ svg.fade{position:absolute;left:-3%;bottom:0;width:106%;height:46vh;pointer-even
   var bars=$('bars');
   for(var i=0;i<28;i++){var b=document.createElement('i');b.style.animationDelay=(i*.07)+'s';b.style.animationDuration=(1+(i%5)*.15)+'s';bars.appendChild(b);}
   var lt=$('ltext'),op=$('open');
-  setTimeout(function(){lt.style.opacity=0;setTimeout(function(){lt.textContent='tuning the morning';lt.style.opacity=1;},500);},1800);
-  setTimeout(function(){lt.style.opacity=0;setTimeout(function(){lt.textContent='ready when you are';lt.style.opacity=1;op.classList.add('on');},500);},3600);
+  setTimeout(function(){lt.style.opacity=0;setTimeout(function(){lt.textContent='a little something in internet';lt.style.opacity=1;},500);},1800);
+  setTimeout(function(){lt.style.opacity=0;setTimeout(function(){lt.textContent='from me to you!';lt.style.opacity=1;op.classList.add('on');},500);},3600);
 
   // soft mountains
   function smooth(p){
